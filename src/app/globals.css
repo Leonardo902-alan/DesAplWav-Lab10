@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-portal-dark text-gray-100 antialiased;
+  }
+}
+
+@layer utilities {
+  .gradient-portal {
+    @apply bg-gradient-to-br from-portal-green/20 via-portal-blue/10 to-portal-dark;
+  }
+
+  .card-glow {
+    @apply transition-all duration-300 hover:shadow-lg hover:shadow-portal-green/20 hover:-translate-y-1;
+  }
+}
